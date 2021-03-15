@@ -62,3 +62,7 @@
 | `peakMFD`           | text: `STRING`, peakTimeSeconds: `FLOAT`, peakInteractionCallback?: `STRING`                               | `SUCCESS` | Temporarily overrides MFD display with in-game info (For example a message received)                                                                                                                              |
 | `removeMFDEntry`    | entryId: `STRING`                                                                                          | `SUCCESS` |                                                                                                                                                                                                                   |
 | `editMFDEntry`      | entryId: `STRING`, text: `STRING`, interactionCallback?: `STRING`                                          | `SUCCESS` |                                                                                                                                                                                                                   |
+
+#LED Flash Patterns
+
+![LED Flash Pattern Image](https://raw.githubusercontent.com/wulkanat/EDDX52/33ca033113a7b2f48516003d9e279a7d9050a609/.wiki/flash_patterns.svg)
